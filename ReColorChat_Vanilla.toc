@@ -1,7 +1,8 @@
-## Interface: 11507
+## Interface: 11509
 ## Title: ReColorChat
-## Notes: Recolors the chat since the UI changes from patch 1.14.4
+## Notes: Shows player names in chat in their class color.
 ## Author: Marris
 ## Version: @project-version@
+## IconTexture: Interface\AddOns\ReColorChat\Media\icon
 
-ReColorChat-classic.lua
+ReColorChat.lua

@@ -1,0 +1,8 @@
+## Interface: 20506
+## Title: ReColorChat
+## Notes: Shows player names in chat in their class color.
+## Author: Marris
+## Version: @project-version@
+## IconTexture: Interface\AddOns\ReColorChat\Media\icon
+
+ReColorChat.lua

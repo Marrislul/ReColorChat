@@ -1,2 +1,5 @@
-1.2.0:
-- Updated toc file style
+1.3.0:
+- The addon is tiny now. It only turns on the game's own setting for class colors in chat, and the colors are there right after login.
+- added Burning Crusade Classic Anniversary and Mists Classic
+- removed Wrath and Cataclysm Classic
+- added an icon for the addon list
